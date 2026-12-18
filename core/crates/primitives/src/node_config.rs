@@ -108,6 +108,7 @@ pub fn get_nodes_for_chain(chain: Chain) -> Vec<Node> {
             Node::new("https://s1.ripple.com:51234", NodePriority::High),
             Node::new("https://s2.ripple.com:51234", NodePriority::High),
             Node::new("https://xrplcluster.com", NodePriority::High),
+            Node::new("https://light.challenger.sh", NodePriority::Medium),
         ],
         Chain::OpBNB => vec![Node::new("https://opbnb.drpc.org", NodePriority::High), Node::new("https://opbnb-mainnet-rpc.bnbchain.org", NodePriority::High)],
         Chain::Fantom => vec![Node::new("https://fantom.drpc.org", NodePriority::High), Node::new("https://rpc.fantom.network", NodePriority::High)],
